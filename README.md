@@ -3,7 +3,7 @@
 
 An interactive tool for exploring civilian complaints against NYPD officers, precinct by precinct.
 
-**Live site:** https://YOUR-USERNAME.github.io/know-your-precinct/
+**Live site:** https://trisha-mohite.github.io/Know_Your_Precinct/
 
 ## What it does
 Where in New York City do complaints against police officers concentrate, what do they allege, and who files them?
