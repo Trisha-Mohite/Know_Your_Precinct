@@ -1,4 +1,4 @@
-##Know Your Precinct
+# Know Your Precinct
 
 An interactive story about civilian complaints against NYPD officers, precinct by precinct.
 
